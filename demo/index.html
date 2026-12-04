@@ -154,6 +154,89 @@
   .rawdoc{padding:20px 28px}
   @media(max-width:860px){.stats{grid-template-columns:1fr 1fr}.charts,.arch,.weeks{grid-template-columns:1fr}.map-row{grid-template-columns:1fr}.arrow{transform:rotate(90deg);height:26px}.check{columns:1}.scene{grid-template-columns:60px 1fr}.scene .aud{grid-column:2}.link .ln{transform:rotate(90deg)}.week:after{display:none}.body,.hero{padding-left:18px;padding-right:18px}}
   @media print{header,nav,footer,.doc-bar{display:none!important}section{display:none!important}#m45{display:block!important}body{background:#fff}main{padding:0;max-width:none}.sheet{border:0}.hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+  /* --- Mục 1-3: trình bày trực quan --- */
+  section > .sheet{margin-bottom:16px}
+  .hero.h-dark{background:linear-gradient(120deg,#1d2330 0%,#263450 55%,#0f5e9c 100%)}
+  .stat .bar{height:6px;border-radius:3px;background:#ffffff2e;margin-top:8px;overflow:hidden}
+  .stat .bar i{display:block;height:100%;background:#7cc4ff;border-radius:3px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .chips span{font-size:11px;background:#ffffff26;border-radius:99px;padding:1px 8px}
+  .people{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+  .person{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:center}
+  .person.dm{border-color:#9fc3e3;background:var(--brand-soft)}
+  .person .av{flex:none;width:40px;height:40px;border-radius:50%;background:#475467;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+  .person.dm .av{background:var(--brand)}
+  .person .r{font-weight:650} .person .n{font-size:12px;color:var(--muted)}
+  .badge{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:1px 7px;border-radius:4px;background:var(--brand);color:#fff;margin-top:3px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .need{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;background:#fbfcfd}
+  .need .top{display:flex;gap:8px;align-items:baseline}
+  .need .id{font-weight:700;color:var(--brand);flex:none}
+  .need .meter{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--muted)}
+  .need .meter .track{flex:1;height:8px;border-radius:4px;background:#e8eef5;overflow:hidden}
+  .need .meter .track i{display:block;height:100%;background:var(--brand);border-radius:4px}
+  .need .meter .track.none{background:repeating-linear-gradient(135deg,#f2f4f7 0 6px,#e4e7ec 6px 12px)}
+  .goal{border:1px solid #bfe3cc;background:#f2faf5;border-radius:10px;padding:10px 14px;margin-bottom:8px;display:flex;gap:8px}
+  .goal .id{font-weight:700;color:var(--fit);flex:none}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .fact{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .fact h5{margin:0 0 8px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .fact ul{margin:0;padding-left:16px;font-size:13px} .fact li{margin:3px 0}
+  .fact .big{font-size:18px;font-weight:700}
+  .ctype{display:inline-block;font-size:10.5px;font-weight:700;color:#a15c07;background:#fff3e0;border-radius:4px;padding:0 6px;margin-left:4px}
+  details.raw{border:1px solid var(--line);border-radius:10px;padding:0 14px}
+  details.raw summary{cursor:pointer;padding:10px 0;font-weight:600}
+  details.raw .note{max-height:420px;border-top:1px solid var(--line);padding:8px 0}
+  .flow{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding-bottom:6px}
+  .flow .st{flex:1;min-width:150px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;position:relative}
+  .flow .st.man{background:#fff8ed;border-color:#f5d9a8}
+  .flow .st .k{width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+  .flow .st.man .k{background:#f5d9a8;color:#7a4100}
+  .flow .st .tx{font-size:13px}
+  .flow .st .fl{display:inline-block;margin-top:8px;font-size:10.5px;font-weight:700;color:#a15c07;text-transform:uppercase;letter-spacing:.05em}
+  .flow .ar{flex:none;width:26px;display:flex;align-items:center;justify-content:center;color:#98a2b3;font-size:16px}
+  .ratio{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:4px 0 6px}
+  .prio{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:start}
+  .rank{counter-reset:rk}
+  .rk{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .rk .no{width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .rk .tt{font-size:13px} .rk .tt b{color:var(--brand)}
+  .mini{display:grid;grid-template-columns:62px 1fr 34px;gap:6px;align-items:center;font-size:11.5px;color:var(--muted);margin-top:4px}
+  .mini .tr{height:6px;border-radius:3px;background:#eef2f6;overflow:hidden} .mini .tr i{display:block;height:100%;border-radius:3px}
+  .dist{display:flex;height:34px;border-radius:8px;overflow:hidden}
+  .dist div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12.5px;font-weight:700}
+  .fg{display:grid;grid-template-columns:44px 1.6fr 1fr 150px;gap:14px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+  .fg.head{font-size:11.5px;color:var(--muted);font-weight:600;padding-top:0}
+  .fg .id{font-weight:700;color:var(--brand)}
+  .fg .kind{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .fg .prod{font-weight:650} .fg .alt{font-size:12px;color:var(--muted)}
+  .tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+  .tags span{font-size:11px;background:#f2f4f7;color:#475467;border-radius:4px;padding:1px 6px}
+  .tags span.kw{background:var(--brand-soft);color:var(--brand)}
+  .score .v{font-weight:700;font-size:13px}
+  .score .sb{position:relative;height:8px;border-radius:4px;background:#eef2f6;margin-top:6px}
+  .score .sb i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+  .score .sb b{position:absolute;top:-3px;width:1px;height:14px;background:#98a2b3}
+  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+  .tile{border:1px solid var(--line);border-radius:12px;padding:14px;position:relative;overflow:hidden}
+  .tile:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--brand)}
+  .tile.infra:before{background:#5b4bb7}
+  .tile .g{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+  .tile .nm{font-weight:700;font-size:15px}
+  .tile .ds{font-size:12.5px;color:#475467;margin:6px 0}
+  .slider{display:flex;align-items:center;gap:14px;background:#f6f8fb;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+  .slider label{white-space:nowrap;font-size:13px}
+  .slider .pct{font-size:20px;font-weight:700;color:var(--brand);min-width:52px;text-align:right}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .kp{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .kp .v{font-size:22px;font-weight:700} .kp .l{font-size:12px;color:var(--muted)}
+  .kp.hl{background:var(--brand);border-color:var(--brand);color:#fff} .kp.hl .l{color:#d6e7f5}
+  .lines{margin-top:16px}
+  .ln2{display:grid;grid-template-columns:170px 1fr 120px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+  .ln2 .tr{height:16px;border-radius:8px;background:#e8eef5;position:relative;overflow:hidden}
+  .ln2 .tr i{position:absolute;left:0;top:0;bottom:0;background:var(--brand);border-radius:8px;transition:width .2s}
+  .ln2 .vv{text-align:right;font-weight:650}
+  @media(max-width:860px){.two,.prio,.facts,.kpis{grid-template-columns:1fr}.flow{flex-direction:column}.flow .ar{width:auto;height:22px;transform:rotate(90deg)}.fg{grid-template-columns:36px 1fr}.fg>div:nth-child(n+3){grid-column:2}.fg.head{display:none}.ln2{grid-template-columns:1fr}.slider{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -170,51 +253,20 @@
 </nav>
 <main>
 
-<section id="m1" class="active">
-  <div class="grid g4" id="m1-kpi"></div>
-  <div class="grid g2" style="margin-top:16px">
-    <div class="card">
-      <h3>Ghi chú họp sau khi che dữ liệu cá nhân</h3>
-      <p class="hint">Che PII chạy trước mọi bước xử lý khác. Ô màu cam là chỗ đã được che.</p>
-      <div class="note" id="m1-note"></div>
-    </div>
-    <div class="card">
-      <h3>Hồ sơ yêu cầu</h3>
-      <p class="hint">Thông tin được tự động sắp xếp lại từ ghi chú họp.</p>
-      <div id="m1-profile"></div>
-    </div>
-  </div>
-</section>
+<section id="m1" class="active"><div class="sheet" id="m1-view"></div></section>
 
-<section id="m2">
-  <div class="grid g2">
-    <div class="card">
-      <h3>Quy trình hiện tại</h3>
-      <p class="hint">Bước nền cam là bước làm thủ công.</p>
-      <ul class="steps" id="m2-steps"></ul>
-    </div>
-    <div class="card">
-      <h3>Tác động × khả thi</h3>
-      <p class="hint">Tác động theo số giờ khách nêu, khả thi theo mức đáp ứng của sản phẩm.</p>
-      <div class="quad" id="m2-quad"></div>
-    </div>
-  </div>
-</section>
+<section id="m2"><div class="sheet" id="m2-view"></div></section>
 
 <section id="m3">
-  <div class="card">
-    <h3>Ma trận fit-gap</h3>
-    <p class="hint">Fit: dùng ngay. Configure: cần cấu hình hoặc tích hợp. Customize: cần làm rõ hoặc phát triển thêm. Gap: chưa có sản phẩm phù hợp.</p>
-    <table><thead><tr><th>#</th><th>Nhu cầu</th><th>Sản phẩm</th><th>Mức</th><th>Điểm</th><th>Ghi chú</th></tr></thead><tbody id="m3-rows"></tbody></table>
-    <p id="m3-bundle" style="margin-top:12px"></p>
-  </div>
-  <div class="card" style="margin-top:16px">
-    <h3>Khung ROI</h3>
-    <p class="hint">Chỉ tính giờ công khách hàng đã nêu. Tỷ lệ giảm thời gian là giả định, kéo để xem độ nhạy.</p>
-    <label>Giả định giảm thời gian: <b id="roi-pct"></b></label>
-    <input type="range" id="roi-r" min="10" max="80" step="5">
-    <div class="grid g4" style="margin-top:12px" id="roi-kpi"></div>
-    <p class="hint" id="roi-note"></p>
+  <div class="sheet">
+    <div id="m3-view"></div>
+    <div class="body" style="padding-top:0">
+      <div class="blk"><div class="blk-h"><span class="n">04</span><h3>Khung ROI</h3><span class="sub">chỉ tính giờ công khách hàng đã nêu</span></div>
+        <div class="slider"><label for="roi-r">Giả định giảm thời gian xử lý</label><input type="range" id="roi-r" min="10" max="80" step="5"><span class="pct" id="roi-pct"></span></div>
+        <div id="roi-viz"></div>
+      </div>
+    </div>
+    <div class="foot">Điểm khớp và mức đáp ứng do quy tắc trong code tính ra, dùng để mở đầu thảo luận, không thay cho đánh giá của đội giải pháp.</div>
   </div>
 </section>
 
@@ -269,51 +321,6 @@ function md(src){
 }
 
 function kpi(v, l){ return `<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`; }
-
-function render(){
-  const p = C.profile, m = C.mapping, a = C.analysis;
-  $("#m1-kpi").innerHTML =
-    kpi(`${p.completeness.filled}/${p.completeness.required}`, "trường bắt buộc đã có") +
-    kpi(Object.values(p.pii_masked).reduce((x,y)=>x+y,0), "thông tin cá nhân đã che") +
-    kpi(p.pains.length, "vấn đề khách nêu") +
-    kpi(C.follow_up.length, "câu hỏi cần hỏi thêm");
-  $("#m1-note").innerHTML = md(C.masked_note).replace(/\[(TÊN|SĐT|EMAIL|CCCD|STK|ĐỊA_CHỈ|SỐ_ĐỊNH_DANH)\]/g, '<mark class="pii">$1</mark>');
-  const list = (t, xs) => xs.length ? `<p><b>${t}</b></p><ul>${xs.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : "";
-  $("#m1-profile").innerHTML =
-    `<table><thead><tr><th>Người tham gia</th><th>Vai trò</th><th>Quyết định</th></tr></thead><tbody>` +
-    p.stakeholders.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(s.role)}</td><td>${s.decision_maker?"Có":""}</td></tr>`).join("") + `</tbody></table>` +
-    `<table style="margin-top:12px"><thead><tr><th>Vấn đề</th><th>Giờ/tháng</th></tr></thead><tbody>` +
-    p.pains.map(x=>`<tr><td>${esc(x.text)}</td><td class="num">${x.hours_per_month ?? "chưa có"}</td></tr>`).join("") + `</tbody></table>` +
-    list("Ràng buộc", p.constraints.map(c=>`${c.text} (${c.type})`)) +
-    `<p><b>Ngân sách:</b> ${p.budget ? `${vnd(p.budget.min_vnd)} – ${vnd(p.budget.max_vnd)} đồng` : "chưa có"}</p>` +
-    list("Câu hỏi gợi ý cho buổi sau", C.follow_up);
-
-  $("#m2-steps").innerHTML = a.process.map(s=>`<li class="${s.manual?"manual":""}">${esc(s.text)}${s.manual?'<span class="flag">thủ công</span>':""}</li>`).join("");
-  const q = name => a.priorities.filter(x=>x.quadrant===name).map(x=>`<span class="chip"><b style="display:inline;color:var(--ink)">${x.id}</b> ${esc(x.text.slice(0,70))}… → ${esc(x.product||"?")}</span>`).join("");
-  $("#m2-quad").innerHTML =
-    `<div class="axis y">Tác động →</div><div class="cell"><b>Cần POC để chắc</b>${q("Cần POC để chắc")}</div><div class="cell hot"><b>Làm trước</b>${q("Làm trước")}</div>` +
-    `<div class="axis y"></div><div class="cell"><b>Để sau</b>${q("Để sau")}</div><div class="cell"><b>Làm kèm</b>${q("Làm kèm")}</div>` +
-    `<div></div><div class="axis" style="grid-column:2/4">Khả thi →</div>`;
-
-  $("#m3-rows").innerHTML = m.rows.map(r=>`<tr><td>${r.id}</td><td>${esc(r.text)}</td><td>${esc(r.product||"–")}${r.alternative?`<div class="hint">khác: ${esc(r.alternative)}</div>`:""}</td><td><span class="pill ${r.fit}">${r.fit}</span></td><td>${r.score.toFixed(2)}</td><td class="hint">${esc(r.notes.join("; "))}</td></tr>`).join("");
-  $("#m3-bundle").innerHTML = `<b>Gói đề xuất:</b> ${m.bundle.map(esc).join(", ")}`;
-  $("#roi-r").value = Math.round(C.roi.reduction_assumption*100);
-  roi();
-  showDoc();
-}
-
-function roi(){
-  const r = $("#roi-r").value/100, p = C.profile, cost = p.hourly_cost_vnd;
-  $("#roi-pct").textContent = Math.round(r*100) + "%";
-  const hours = C.roi.lines.reduce((s,l)=>s+l.hours_per_month,0);
-  const month = cost ? hours*r*cost : null;
-  const b = p.budget || {};
-  const lo = month && b.min_vnd ? Math.round(b.min_vnd/month) : null, hi = month && b.max_vnd ? Math.round(b.max_vnd/month) : null;
-  const pay = lo == null ? "–" : lo === hi ? `${lo} tháng` : `${lo}–${hi} tháng`;
-  $("#roi-kpi").innerHTML = kpi(`${hours} giờ`, "giờ/tháng khách nêu") + kpi(`${(hours*r).toFixed(0)} giờ`, "giờ/tháng tiết kiệm (giả định)") +
-    kpi(vnd(month ? month*12 : null), "đồng/năm") + kpi(pay, "hoàn vốn nếu chỉ tính giờ công");
-  $("#roi-note").textContent = C.roi.not_counted.length ? "Chưa lượng hóa: " + C.roi.not_counted.join("; ") : "";
-}
 
 /* ---------- Mục 4: tài liệu dạng trình bày ---------- */
 let raw = false;
@@ -445,6 +452,132 @@ function viewPOC(){
     ${blk("03", "Tiêu chí thành công", "dùng đúng mục tiêu khách hàng đã nêu", `<div class="cards">${crit.map(([g]) => `<div class="target"><div class="goal">${esc(g)}</div><div class="ba"><div class="b1">Đo nền<br>tuần 1</div><span>→</span><div class="b2">Đo lại<br>tuần 4</div></div></div>`).join("")}</div>`)}
     ${stop.length ? `<div class="callout warn"><b>Điều kiện dừng</b>${stop.map(esc).join(". ")}.</div>` : ""}
     </div>${draftNote}`;
+}
+
+const FITC = {Fit:"#166534", Configure:"#0f5e9c", Customize:"#a15c07", Gap:"#b42318"};
+const CTYPE = {data_residency:"Lưu trữ dữ liệu", compliance:"Tuân thủ", it_capacity:"Năng lực IT", downtime:"Vận hành"};
+const piiMark = h => h.replace(/\[(TÊN|SĐT|EMAIL|CCCD|STK|ĐỊA_CHỈ|SỐ_ĐỊNH_DANH)\]/g, '<mark class="pii">$1</mark>');
+const roleInit = s => initials(s.replace(/^(Giám đốc|Trưởng phòng|Trưởng|Quản lý)\s+/i, "")) || "?";
+
+function viewDiscovery(){
+  const p = C.profile, cp = p.completeness, pii = p.pii_masked, piiN = Object.values(pii).reduce((x,y)=>x+y,0);
+  const maxH = Math.max(1, ...p.pains.map(x => x.hours_per_month || 0));
+  const asks = [...C.follow_up, ...p.open_questions];
+  return `<div class="hero h-dark">
+    <div class="eyebrow">Discovery · buổi họp ngày ${esc(p.meeting_date || "–")}</div>
+    <h2>${esc(p.client)}</h2>
+    <div class="meta">${p.context.map(esc).join(" · ")}</div>
+    <div class="stats">
+      <div class="stat"><div class="v">${cp.filled}/${cp.required}</div><div class="l">trường bắt buộc đã có trong hồ sơ</div><div class="bar"><i style="width:${cp.filled/cp.required*100}%"></i></div></div>
+      <div class="stat"><div class="v">${piiN}</div><div class="l">thông tin cá nhân đã che trước khi xử lý</div><div class="chips">${Object.entries(pii).map(([k,v])=>`<span>${esc(k)} × ${v}</span>`).join("")}</div></div>
+      <div class="stat"><div class="v">${p.pains.length} + ${p.goals.length}</div><div class="l">vấn đề và mục tiêu khách nêu</div></div>
+      <div class="stat"><div class="v">${asks.length}</div><div class="l">câu hỏi cần hỏi ở buổi sau</div></div>
+    </div></div>
+  <div class="body">
+  ${blk("01", "Người tham gia", "", `<div class="people">${p.stakeholders.map(s => `<div class="person ${s.decision_maker?"dm":""}"><div class="av">${esc(roleInit(s.role))}</div><div><div class="r">${esc(s.role)}</div><div class="n">${esc(s.name)}</div>${s.decision_maker?`<span class="badge">Người quyết định</span>`:""}</div></div>`).join("")}</div>`)}
+  ${blk("02", "Khách hàng nói gì", "thanh ngang: số giờ mỗi tháng khách tự ước tính", `<div class="two">
+     <div>${p.pains.map((x,i) => { const h = x.hours_per_month; return `<div class="need"><div class="top"><span class="id">P${i+1}</span><span>${esc(x.text)}</span></div>
+        <div class="meter"><div class="track ${h?"":"none"}">${h?`<i style="width:${h/maxH*100}%"></i>`:""}</div><span>${h ? h + " giờ/tháng" : "chưa có số"}</span></div></div>`; }).join("")}</div>
+     <div>${p.goals.map((g,i) => `<div class="goal"><span class="id">G${i+1}</span><span>${esc(g)}</span></div>`).join("")}
+       <div class="callout info" style="margin-top:10px"><b>Vì sao tách vấn đề và mục tiêu</b>Vấn đề cho biết đang mất gì, mục tiêu cho biết khách sẽ đo thành công bằng gì. Mục tiêu được dùng lại làm tiêu chí của POC.</div></div>
+   </div>`)}
+  ${blk("03", "Bối cảnh kỹ thuật và thương mại", "", `<div class="facts">
+     <div class="fact"><h5>Hệ thống hiện có</h5><ul>${p.systems.map(s=>`<li>${esc(s)}</li>`).join("") || "<li>Chưa ghi nhận</li>"}</ul></div>
+     <div class="fact"><h5>Ràng buộc</h5><ul>${p.constraints.map(c=>`<li>${esc(c.text)}<span class="ctype">${esc(CTYPE[c.type]||c.type)}</span></li>`).join("")}</ul></div>
+     <div class="fact"><h5>Ngân sách</h5><div class="big">${p.budget ? (p.budget.min_vnd===p.budget.max_vnd ? vnd(p.budget.min_vnd) : `${vnd(p.budget.min_vnd)} – ${vnd(p.budget.max_vnd)}`) : "chưa có"}</div><div class="hint">${p.hourly_cost_vnd ? `chi phí giờ công ${(p.hourly_cost_vnd).toLocaleString("vi-VN")} đ/giờ` : ""}</div></div>
+     <div class="fact"><h5>Thời gian</h5><ul>${p.timeline.map(t=>`<li>${esc(t)}</li>`).join("") || "<li>Chưa có</li>"}</ul></div>
+   </div>`)}
+  ${blk("04", "Chuẩn bị cho buổi sau", `${asks.length} câu hỏi`, `<ul class="check">${asks.map(q=>`<li>${esc(q)}</li>`).join("")}</ul>`)}
+  ${blk("05", "Ghi chú gốc", "", `<details class="raw"><summary>Xem ghi chú họp sau khi che dữ liệu cá nhân (ô cam là chỗ đã che)</summary><div class="note">${piiMark(md(C.masked_note))}</div></details>`)}
+  </div>`;
+}
+
+function scatter(pr){
+  const W = 440, H = 370, L = 40, R = 14, T = 14, B = 36, XM = 1.08, YM = 1.15;
+  const X = v => L + v/XM*(W-L-R), Y = v => T + (1-v/YM)*(H-T-B);
+  const seen = {}, pts = pr.map(x => { const k = x.impact+"|"+x.feasibility; const n = seen[k] = (seen[k]||0)+1; return {...x, dx:(n-1)*16}; });
+  const quads = [[0,0.6,0.65,YM,"Cần POC để chắc","#fff8ed"],[0.6,XM,0.65,YM,"Làm trước","#e6f0f8"],[0,0.6,0,0.65,"Để sau","#f8f9fb"],[0.6,XM,0,0.65,"Làm kèm","#f4f5f7"]];
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Ma trận tác động và khả thi">
+    ${quads.map(([x0,x1,y0,y1,t,c]) => `<rect x="${X(x0)}" y="${Y(y1)}" width="${X(x1)-X(x0)}" height="${Y(y0)-Y(y1)}" fill="${c}"/><text x="${X(x0)+8}" y="${Y(y1)+16}" font-size="11" font-weight="700" fill="${t==="Làm trước"?"#0f5e9c":"#98a2b3"}">${t}</text>`).join("")}
+    <line x1="${X(0.6)}" x2="${X(0.6)}" y1="${T}" y2="${H-B}" stroke="#d0d5dd" stroke-dasharray="3 3"/>
+    <line x1="${L}" x2="${W-R}" y1="${Y(0.65)}" y2="${Y(0.65)}" stroke="#d0d5dd" stroke-dasharray="3 3"/>
+    <rect x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="none" stroke="#e4e7ec"/>
+    ${pts.map(x => `<g><circle cx="${X(x.feasibility)+x.dx}" cy="${Y(x.impact)}" r="13" fill="${FITC[x.fit]}" opacity=".92" stroke="#fff" stroke-width="2"/><text x="${X(x.feasibility)+x.dx}" y="${Y(x.impact)+4}" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">${x.id}</text><title>${esc(x.id+": "+x.text)}</title></g>`).join("")}
+    ${[0,0.5,1].map(v=>`<text x="${X(v)}" y="${H-B+14}" font-size="10.5" fill="#667085" text-anchor="middle">${v}</text><text x="${L-6}" y="${Y(v)+4}" font-size="10.5" fill="#667085" text-anchor="end">${v}</text>`).join("")}
+    <text x="${(L+W-R)/2}" y="${H-4}" font-size="11" fill="#667085" text-anchor="middle">Khả thi →</text>
+    <text x="11" y="${(T+H-B)/2}" font-size="11" fill="#667085" text-anchor="middle" transform="rotate(-90 11 ${(T+H-B)/2})">Tác động →</text>
+  </svg>`;
+}
+
+function viewAnalysis(){
+  const p = C.profile, a = C.analysis, pr = a.priorities, n = a.process.length, man = a.manual_steps;
+  const first = pr.filter(x => x.quadrant === "Làm trước");
+  return `<div class="hero h-dark">
+    <div class="eyebrow">Phân tích nghiệp vụ</div><h2>${esc(p.client)}</h2>
+    <div class="meta">Quy trình hiện tại và thứ tự nên giải quyết các vấn đề</div>
+    <div class="stats">
+      <div class="stat"><div class="v">${n} bước</div><div class="l">trong quy trình khách mô tả</div></div>
+      <div class="stat"><div class="v">${man}/${n}</div><div class="l">bước còn làm thủ công</div><div class="bar"><i style="width:${man/n*100}%;background:#ffc27a"></i></div></div>
+      <div class="stat"><div class="v">${a.hours_reported} giờ</div><div class="l">mỗi tháng khách nêu cho các vấn đề</div></div>
+      <div class="stat"><div class="v">${first.length}</div><div class="l">vấn đề nên làm trước</div></div>
+    </div></div>
+  <div class="body">
+  ${blk("01", "Quy trình hiện tại", "ô cam: bước thủ công", `<div class="flow">${a.process.map((s,i) => `${i?'<div class="ar">→</div>':""}<div class="st ${s.manual?"man":""}"><div class="k">${s.step}</div><div class="tx">${esc(s.text)}</div>${s.manual?'<span class="fl">thủ công</span>':""}</div>`).join("")}</div>`)}
+  ${blk("02", "Nên giải quyết vấn đề nào trước", "", `<div class="prio">
+    <div class="panel"><h4>Tác động × khả thi</h4><p class="hint">Màu chấm theo mức đáp ứng của sản phẩm. Đường nét đứt là ngưỡng chia ô.</p>${scatter(pr)}
+      <div class="legend">${Object.entries(FITC).map(([k,c])=>`<span><i style="background:${c}"></i>${k}</span>`).join("")}</div></div>
+    <div><div class="rank">${pr.map((x,i) => `<div class="rk"><div class="no">${i+1}</div><div><div class="tt"><b>${x.id}</b> ${esc(x.text)} → <b>${esc(x.product||"?")}</b> <span class="pr ${QCLS[x.quadrant]}">${esc(x.quadrant)}</span></div>
+        <div class="mini"><span>Tác động</span><div class="tr"><i style="width:${x.impact*100}%;background:#0f5e9c"></i></div><span>${x.impact.toFixed(2)}</span></div>
+        <div class="mini" style="margin-top:2px"><span>Khả thi</span><div class="tr"><i style="width:${x.feasibility*100}%;background:${FITC[x.fit]}"></i></div><span>${x.feasibility.toFixed(2)}</span></div></div></div>`).join("")}</div>
+      <div class="callout info"><b>Cách chấm</b>Tác động theo số giờ khách nêu (vấn đề gây mất tiền nhưng chưa có số được mức trung bình cao). Khả thi theo mức đáp ứng: Fit 0,9 · Configure 0,7 · Customize 0,45 · Gap 0,2.</div></div>
+  </div>`)}
+  </div>`;
+}
+
+function viewMapping(){
+  const p = C.profile, m = C.mapping, cat = Object.fromEntries(DATA.catalog.map(c => [c.name, c]));
+  const cnt = k => m.rows.filter(r => r.fit === k).length, N = m.rows.length;
+  const DEP = {cloud_vn:"Cloud VN", on_prem:"Tại chỗ", edge:"Edge"};
+  return `<div class="hero h-dark">
+    <div class="eyebrow">Đối chiếu sản phẩm</div><h2>${esc(p.client)}</h2>
+    <div class="meta">${N} nhu cầu đối chiếu với ${DATA.catalog.length} sản phẩm trong danh mục</div>
+    <div class="stats">${["Fit","Configure","Customize","Gap"].map(k => `<div class="stat"><div class="v">${cnt(k)}</div><div class="l">${{Fit:"dùng được ngay",Configure:"cần cấu hình hoặc tích hợp",Customize:"cần làm rõ hoặc phát triển thêm",Gap:"chưa có sản phẩm phù hợp"}[k]} (${k})</div></div>`).join("")}</div></div>
+  <div class="body">
+  ${blk("01", "Mức đáp ứng tổng thể", "", `<div class="dist">${["Fit","Configure","Customize","Gap"].filter(cnt).map(k => `<div style="flex:${cnt(k)};background:${FITC[k]}">${k} · ${cnt(k)}</div>`).join("")}</div>`)}
+  ${blk("02", "Ma trận fit-gap", "vạch xám: ngưỡng Customize 0,16 · Configure 0,28 · Fit 0,42", `<div class="fg head"><div>#</div><div>Nhu cầu</div><div>Sản phẩm</div><div>Điểm khớp (0–1)</div></div>` +
+    m.rows.map(r => `<div class="fg"><div><div class="id">${r.id}</div><div class="kind">${r.kind==="Vấn đề"?"vấn đề":"mục tiêu"}</div></div>
+      <div>${esc(r.text)}<div class="tags">${(r.matched_keywords||[]).map(k=>`<span class="kw">${esc(k)}</span>`).join("")}${r.notes.map(n=>`<span>${esc(n)}</span>`).join("")}</div></div>
+      <div><div class="prod">${esc(r.product||"Chưa có")} <span class="pill ${r.fit}">${r.fit}</span></div>${r.alternative?`<div class="alt">phương án khác: ${esc(r.alternative)}</div>`:""}</div>
+      <div class="score"><div class="v">${r.score.toFixed(2)}</div><div class="sb"><i style="width:${Math.min(1,r.score)*100}%;background:${FITC[r.fit]}"></i><b style="left:16%"></b><b style="left:28%"></b><b style="left:42%"></b></div></div></div>`).join("") +
+    `<p class="hint" style="margin-top:8px">Chip xanh: từ khóa trùng với sản phẩm. Chip xám: ghi chú sinh từ ràng buộc. Mức cuối cùng còn xét ràng buộc tích hợp, nên điểm cao vẫn có thể là Configure.</p>`)}
+  ${blk("03", "Gói đề xuất", `${m.bundle.length} thành phần`, `<div class="tiles">${m.bundle.map(n => { const c = cat[n] || {}; const ids = m.rows.filter(r => r.product === n).map(r => r.id);
+      return `<div class="tile ${/Cloud/.test(n)?"infra":""}"><div class="nm">${esc(n)}</div><div class="g">${esc(c.group||"")}</div><div class="ds">${esc((c.description||"").split(":")[0])}</div>
+      <div class="tags">${ids.length ? ids.map(i=>`<span class="kw">${i}</span>`).join("") : `<span>hạ tầng cho cả gói</span>`}${(c.deployment||[]).map(d=>`<span>${DEP[d]||d}</span>`).join("")}</div></div>`; }).join("")}</div>`)}
+  </div>`;
+}
+
+function render(){
+  $("#m1-view").innerHTML = viewDiscovery();
+  $("#m2-view").innerHTML = viewAnalysis();
+  $("#m3-view").innerHTML = viewMapping();
+  $("#roi-r").value = Math.round(C.roi.reduction_assumption*100);
+  roi();
+  showDoc();
+}
+
+function roi(){
+  const r = red(), pb = payback(r), cost = C.profile.hourly_cost_vnd;
+  $("#roi-pct").textContent = Math.round(r*100) + "%";
+  const pay = pb.lo ? (Math.round(pb.lo) === Math.round(pb.hi ?? pb.lo) ? `${Math.round(pb.lo)} tháng` : `${Math.round(pb.lo)}–${Math.round(pb.hi)} tháng`) : "–";
+  const maxH = Math.max(1, ...C.roi.lines.map(l => l.hours_per_month));
+  $("#roi-viz").innerHTML = `<div class="kpis">
+      <div class="kp"><div class="v">${pb.hours} giờ</div><div class="l">mỗi tháng khách nêu</div></div>
+      <div class="kp"><div class="v">${Math.round(pb.hours*r)} giờ</div><div class="l">mỗi tháng tiết kiệm (giả định)</div></div>
+      <div class="kp hl"><div class="v">${vnd(pb.month*12)}</div><div class="l">đồng mỗi năm</div></div>
+      <div class="kp"><div class="v">${pay}</div><div class="l">hoàn vốn nếu chỉ tính giờ công</div></div></div>
+    <div class="lines">${C.roi.lines.map(l => `<div class="ln2"><div><b>${esc(l.need)}</b> · ${esc(l.product)}</div><div class="tr" style="width:${l.hours_per_month/maxH*100}%"><i style="width:${r*100}%"></i></div><div class="vv">${vnd(l.hours_per_month*r*cost)}/tháng</div></div>`).join("")}</div>
+    <p class="hint" style="margin-top:8px">Cách tính: giờ khách nêu × tỷ lệ giảm × ${cost ? cost.toLocaleString("vi-VN") : "–"} đ/giờ. Hoàn vốn = ngân sách ÷ tiền tiết kiệm mỗi tháng.</p>
+    ${C.roi.not_counted.length ? `<div class="callout warn"><b>Chưa có trong con số trên</b>${C.roi.not_counted.map(esc).join("; ")}. Cần hỏi khách số giờ hoặc số tiền để đưa vào.</div>` : ""}`;
 }
 
 const VIEWS = {business_brief: viewBusiness, it_brief: viewIT, demo_script: viewDemo, poc_plan: viewPOC};
