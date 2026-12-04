@@ -4,7 +4,7 @@
 
 **Bộ công cụ presales có AI hỗ trợ: từ ghi chú họp discovery đến hồ sơ yêu cầu, ma trận fit-gap, khung ROI và kế hoạch POC**
 
-> Đây là **sáng kiến và prototype** tôi tự làm khi ứng tuyển vị trí *Product Consultant* tại CMC TS. Repo thể hiện cách tôi sẽ làm việc với khách hàng doanh nghiệp và kế hoạch triển khai nếu được nhận, **không phải** công cụ CMC đang dùng.
+> Đây là **sáng kiến và prototype** tôi tự làm khi ứng tuyển vị trí *Product Consultant*. Repo thể hiện cách tôi sẽ làm việc với khách hàng doanh nghiệp và kế hoạch triển khai nếu được nhận, **không phải** công cụ Quý công ty đang dùng.
 > **Khách hàng trong repo là giả lập.** Danh mục sản phẩm trong `catalog/products.json` do tôi tự tổng hợp từ thông tin công khai, chỉ ở mức mô tả chung.
 
 **Demo:** https://tangocgianhu.github.io/presales-blueprint/demo/ (chọn khách hàng ở góc phải, kéo thanh ROI ở mục 3 để xem biểu đồ ở mục 4 thay đổi theo)
