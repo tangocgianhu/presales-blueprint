@@ -1,0 +1,8 @@
+﻿id,loai,nhu_cau,san_pham,muc_dap_ung,diem,ghi_chu
+P1,Vấn đề,"Lỗi in lệch màu, mất nét lọt tới khách hàng, tháng trước bị trả 3 lô hàng",CMC AI Vision,Configure,0.621,Cần tích hợp với camera IP; Triển khai tại chỗ (on-prem/edge)
+P2,Vấn đề,QC mất khoảng 200 giờ/tháng cho kiểm tra thủ công,CMC AI Vision,Configure,0.293,Cần tích hợp với camera IP; Triển khai tại chỗ (on-prem/edge)
+P3,Vấn đề,"Chấm công thẻ giấy có tình trạng chấm hộ, tổng hợp công mất khoảng 40 giờ/tháng",CIVAMS,Fit,0.461,Triển khai tại chỗ (on-prem/edge)
+P4,Vấn đề,"Mạng internet tại xưởng yếu, không ổn định",CMC AI Box,Configure,0.636,Cần tích hợp với camera IP; Triển khai tại chỗ (on-prem/edge)
+G1,Mục tiêu,Phát hiện lỗi in ngay trên dây chuyền thay vì cuối ca,CMC AI Vision,Configure,0.793,Cần tích hợp với camera IP; Triển khai tại chỗ (on-prem/edge)
+G2,Mục tiêu,Giảm số lô bị khách trả về,CMC AI Vision,Configure,0.357,Cần tích hợp với camera IP; Triển khai tại chỗ (on-prem/edge)
+G3,Mục tiêu,"Chấm công tự động, đồng bộ sang tính lương",CeHR,Fit,0.579,

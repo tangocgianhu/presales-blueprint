@@ -1,0 +1,322 @@
+{
+  "_note": "Danh mục tự tổng hợp từ thông tin công khai trên website và báo chí về CMC (12/2026) để chạy prototype. Mô tả năng lực ở mức khái quát, không phải tài liệu sản phẩm chính thức. Cần đối chiếu với tài liệu của Product team trước khi dùng với khách hàng thật.",
+  "products": [
+    {
+      "id": "c-contract",
+      "name": "C-Contract",
+      "group": "Văn bản, hợp đồng",
+      "description": "Quản lý vòng đời hợp đồng điện tử: soạn thảo theo mẫu, luồng phê duyệt nhiều cấp, lưu trữ tập trung, tìm kiếm điều khoản, nhắc hạn và gia hạn hợp đồng, xử lý khối lượng văn bản lớn.",
+      "keywords": [
+        "hợp đồng",
+        "phụ lục",
+        "phê duyệt",
+        "điều khoản",
+        "hết hạn",
+        "gia hạn",
+        "lưu trữ",
+        "tìm kiếm",
+        "nhà cung cấp",
+        "chiết khấu"
+      ],
+      "deployment": [
+        "cloud_vn",
+        "on_prem"
+      ],
+      "integrations": [
+        "erp",
+        "email",
+        "chữ ký số"
+      ]
+    },
+    {
+      "id": "c-sign",
+      "name": "C-Sign",
+      "group": "Ký số, hóa đơn",
+      "description": "Ký số văn bản và hợp đồng điện tử từ xa, ký nhiều bên, xác thực người ký, thay thế quy trình in ra ký tay và scan.",
+      "keywords": [
+        "ký",
+        "chữ ký số",
+        "ký tay",
+        "scan",
+        "in ra",
+        "ký nhiều bên",
+        "xác thực"
+      ],
+      "deployment": [
+        "cloud_vn"
+      ],
+      "integrations": [
+        "c-contract",
+        "email"
+      ]
+    },
+    {
+      "id": "c-invoice",
+      "name": "C-Invoice",
+      "group": "Ký số, hóa đơn",
+      "description": "Hóa đơn điện tử: phát hành, nhận và quản lý hóa đơn đầu ra, đầu vào, kiểm tra thông tin mã số thuế, đồng bộ với phần mềm kế toán.",
+      "keywords": [
+        "hóa đơn",
+        "hóa đơn đầu vào",
+        "mã số thuế",
+        "kế toán",
+        "thuế"
+      ],
+      "deployment": [
+        "cloud_vn"
+      ],
+      "integrations": [
+        "erp",
+        "kế toán"
+      ]
+    },
+    {
+      "id": "c-ocr",
+      "name": "C-OCR",
+      "group": "Văn bản, hợp đồng",
+      "description": "Nhận dạng và trích xuất thông tin từ ảnh chụp, bản scan văn bản tiếng Việt như hóa đơn, chứng từ, giấy tờ; giảm nhập liệu tay.",
+      "keywords": [
+        "nhập tay",
+        "nhập liệu",
+        "scan",
+        "chứng từ",
+        "trích xuất",
+        "hóa đơn",
+        "sai sót",
+        "nhận dạng"
+      ],
+      "deployment": [
+        "cloud_vn",
+        "on_prem"
+      ],
+      "integrations": [
+        "erp",
+        "api"
+      ]
+    },
+    {
+      "id": "c-ai-legal",
+      "name": "C-AI Legal (CLS)",
+      "group": "Văn bản, hợp đồng",
+      "description": "Trợ lý AI pháp lý: tra cứu văn bản pháp luật, rà soát rủi ro và điều khoản trong hợp đồng.",
+      "keywords": [
+        "pháp lý",
+        "rà soát",
+        "rủi ro",
+        "điều khoản",
+        "luật",
+        "tuân thủ"
+      ],
+      "deployment": [
+        "cloud_vn"
+      ],
+      "integrations": [
+        "c-contract"
+      ]
+    },
+    {
+      "id": "c-ai-office",
+      "name": "C-AI Office",
+      "group": "AI Agent, trợ lý",
+      "description": "Trợ lý AI cho văn phòng: hỏi đáp trên tài liệu nội bộ, tóm tắt, tra cứu nhanh thông tin trong kho văn bản của doanh nghiệp.",
+      "keywords": [
+        "tra cứu",
+        "tìm lại",
+        "tài liệu nội bộ",
+        "hỏi đáp",
+        "tóm tắt",
+        "văn phòng",
+        "mất thời gian"
+      ],
+      "deployment": [
+        "cloud_vn",
+        "on_prem"
+      ],
+      "integrations": [
+        "microsoft 365",
+        "email"
+      ]
+    },
+    {
+      "id": "c-bizagent",
+      "name": "C-BizAgent",
+      "group": "AI Agent, trợ lý",
+      "description": "AI Agent cho nghiệp vụ doanh nghiệp: tự động hóa các tác vụ lặp lại theo quy trình, kết nối dữ liệu từ nhiều hệ thống, cảnh báo theo điều kiện.",
+      "keywords": [
+        "tự động",
+        "lặp lại",
+        "cảnh báo",
+        "nhắc",
+        "quy trình",
+        "agent",
+        "nhiều hệ thống"
+      ],
+      "deployment": [
+        "cloud_vn"
+      ],
+      "integrations": [
+        "erp",
+        "crm",
+        "api"
+      ]
+    },
+    {
+      "id": "c-agent",
+      "name": "C-AGENT",
+      "group": "AI Agent, trợ lý",
+      "description": "Nền tảng xây dựng AI Agent và chatbot chăm sóc khách hàng, trả lời tự động trên nhiều kênh.",
+      "keywords": [
+        "chatbot",
+        "chăm sóc khách hàng",
+        "trả lời tự động",
+        "đa kênh",
+        "agent",
+        "hỏi đáp khách hàng"
+      ],
+      "deployment": [
+        "cloud_vn"
+      ],
+      "integrations": [
+        "crm",
+        "zalo",
+        "website"
+      ]
+    },
+    {
+      "id": "cmc-ai-vision",
+      "name": "CMC AI Vision",
+      "group": "Thị giác máy tính",
+      "description": "Phân tích hình ảnh và video bằng AI: phát hiện lỗi sản phẩm trên dây chuyền, kiểm tra chất lượng bằng camera, giám sát an toàn khu vực.",
+      "keywords": [
+        "camera",
+        "lỗi",
+        "kiểm tra chất lượng",
+        "qc",
+        "bằng mắt",
+        "dây chuyền",
+        "hình ảnh",
+        "an toàn",
+        "giám sát",
+        "lỗi in",
+        "lệch màu",
+        "mất nét",
+        "lô",
+        "trả về",
+        "phát hiện lỗi"
+      ],
+      "deployment": [
+        "on_prem",
+        "edge"
+      ],
+      "integrations": [
+        "camera ip",
+        "mes"
+      ]
+    },
+    {
+      "id": "cmc-ai-box",
+      "name": "CMC AI Box",
+      "group": "Thị giác máy tính",
+      "description": "Thiết bị xử lý AI tại biên, chạy mô hình thị giác ngay tại nhà xưởng, dùng lại camera sẵn có, không cần gửi video ra ngoài.",
+      "keywords": [
+        "tại chỗ",
+        "nhà xưởng",
+        "camera sẵn có",
+        "độ trễ",
+        "edge",
+        "không gửi ra ngoài",
+        "mạng yếu",
+        "tại xưởng",
+        "internet"
+      ],
+      "deployment": [
+        "edge"
+      ],
+      "integrations": [
+        "camera ip"
+      ]
+    },
+    {
+      "id": "civams",
+      "name": "CIVAMS",
+      "group": "Thị giác máy tính",
+      "description": "Nhận diện khuôn mặt cho chấm công, kiểm soát ra vào và quản lý khách tại tòa nhà, nhà máy.",
+      "keywords": [
+        "chấm công",
+        "khuôn mặt",
+        "ra vào",
+        "kiểm soát",
+        "công nhân",
+        "ca làm"
+      ],
+      "deployment": [
+        "on_prem",
+        "edge"
+      ],
+      "integrations": [
+        "hr",
+        "cửa từ"
+      ]
+    },
+    {
+      "id": "cehr",
+      "name": "CeHR",
+      "group": "Vận hành nội bộ",
+      "description": "Quản trị nhân sự: hồ sơ nhân viên, chấm công, tính lương, quy trình nhân sự.",
+      "keywords": [
+        "nhân sự",
+        "tính lương",
+        "chấm công",
+        "hồ sơ nhân viên",
+        "hr"
+      ],
+      "deployment": [
+        "cloud_vn"
+      ],
+      "integrations": [
+        "chấm công",
+        "kế toán"
+      ]
+    },
+    {
+      "id": "c-voice",
+      "name": "C-Voice",
+      "group": "Vận hành nội bộ",
+      "description": "Công nghệ giọng nói: chuyển giọng nói thành văn bản tiếng Việt, tổng đài tự động, ghi biên bản cuộc gọi và cuộc họp.",
+      "keywords": [
+        "giọng nói",
+        "tổng đài",
+        "cuộc gọi",
+        "biên bản",
+        "ghi âm"
+      ],
+      "deployment": [
+        "cloud_vn",
+        "on_prem"
+      ],
+      "integrations": [
+        "tổng đài",
+        "crm"
+      ]
+    },
+    {
+      "id": "cmc-cloud",
+      "name": "CMC Cloud",
+      "group": "Hạ tầng, bảo mật",
+      "description": "Hạ tầng điện toán đám mây đặt tại Việt Nam, đáp ứng yêu cầu lưu trữ dữ liệu trong nước, có dịch vụ bảo mật và giám sát an ninh.",
+      "keywords": [
+        "lưu tại việt nam",
+        "trong nước",
+        "hạ tầng",
+        "máy chủ",
+        "bảo mật",
+        "dữ liệu",
+        "it ít người"
+      ],
+      "deployment": [
+        "cloud_vn"
+      ],
+      "integrations": []
+    }
+  ]
+}

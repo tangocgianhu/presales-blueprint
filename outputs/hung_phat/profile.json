@@ -1,0 +1,91 @@
+{
+  "client": "Công ty TNHH Bao bì Hưng Phát",
+  "meeting_date": "25/11/2026",
+  "source": "data/notes/hung_phat.md",
+  "stakeholders": [
+    {
+      "name": "Ông [TÊN]",
+      "role": "Giám đốc Nhà máy",
+      "decision_maker": true
+    },
+    {
+      "name": "Anh [TÊN]",
+      "role": "Trưởng bộ phận QC",
+      "decision_maker": false
+    },
+    {
+      "name": "Chị [TÊN]",
+      "role": "Trưởng phòng Nhân sự",
+      "decision_maker": false
+    }
+  ],
+  "context": [
+    "Sản xuất bao bì giấy in offset cho ngành thực phẩm, 2 xưởng, 6 dây chuyền",
+    "Khoảng 350 công nhân làm 3 ca"
+  ],
+  "current_process": [
+    "QC kiểm tra lỗi in bằng mắt, lấy mẫu ngẫu nhiên cuối mỗi ca",
+    "Lô lỗi phát hiện muộn phải in lại toàn bộ",
+    "Công nhân chấm công bằng thẻ giấy, tổ trưởng tổng hợp cuối tháng",
+    "Phòng Nhân sự nhập công vào Excel để tính lương"
+  ],
+  "pains": [
+    {
+      "text": "Lỗi in lệch màu, mất nét lọt tới khách hàng, tháng trước bị trả 3 lô hàng",
+      "hours_per_month": null
+    },
+    {
+      "text": "QC mất khoảng 200 giờ/tháng cho kiểm tra thủ công",
+      "hours_per_month": 200.0
+    },
+    {
+      "text": "Chấm công thẻ giấy có tình trạng chấm hộ, tổng hợp công mất khoảng 40 giờ/tháng",
+      "hours_per_month": 40.0
+    },
+    {
+      "text": "Mạng internet tại xưởng yếu, không ổn định",
+      "hours_per_month": null
+    }
+  ],
+  "goals": [
+    "Phát hiện lỗi in ngay trên dây chuyền thay vì cuối ca",
+    "Giảm số lô bị khách trả về",
+    "Chấm công tự động, đồng bộ sang tính lương"
+  ],
+  "systems": [
+    "Camera IP đã lắp ở 4 trên 6 dây chuyền để giám sát an ninh",
+    "Phần mềm kế toán MISA, tính lương bằng Excel"
+  ],
+  "constraints": [
+    {
+      "text": "Hình ảnh sản xuất không được gửi ra khỏi nhà máy",
+      "type": "data_residency"
+    },
+    {
+      "text": "Không dừng dây chuyền quá 1 ca khi lắp đặt",
+      "type": "downtime"
+    }
+  ],
+  "budget": {
+    "text": "Ngân sách dự kiến: khoảng 1,5 tỷ đồng",
+    "min_vnd": 1500000000,
+    "max_vnd": 1500000000
+  },
+  "hourly_cost_vnd": 90000,
+  "timeline": [
+    "Muốn thử trên 1 dây chuyền trong tháng 2/2027"
+  ],
+  "open_questions": [
+    "Camera hiện tại có đủ độ phân giải để thấy lỗi in nhỏ không?",
+    "Tính lương có chuyển sang phần mềm nhân sự hay giữ Excel?"
+  ],
+  "pii_masked": {
+    "SĐT": 1,
+    "TÊN": 3
+  },
+  "completeness": {
+    "filled": 9,
+    "required": 9,
+    "missing": []
+  }
+}

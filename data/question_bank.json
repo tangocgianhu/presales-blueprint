@@ -1,0 +1,36 @@
+{
+  "_note": "Bộ câu hỏi discovery. 'by_field' dùng để gợi ý câu hỏi bổ sung khi hồ sơ còn thiếu trường. 'by_industry' và 'by_persona' dùng để chuẩn bị trước buổi họp.",
+  "by_field": {
+    "stakeholders": ["Ngoài anh/chị, còn ai tham gia đánh giá giải pháp này?"],
+    "decision_maker": ["Ai là người phê duyệt ngân sách cuối cùng, và họ quan tâm nhất đến chỉ số nào?"],
+    "current_process": ["Anh/chị mô tả giúp từng bước hiện nay, từ lúc bắt đầu đến lúc xong việc?"],
+    "pains": ["Bước nào trong quy trình tốn thời gian hoặc hay sai nhất?"],
+    "goals": ["Sau 6 tháng, con số nào thay đổi thì anh/chị coi là dự án thành công?"],
+    "systems": ["Dữ liệu hiện nằm ở hệ thống nào (ERP, CRM, Excel, email)?"],
+    "constraints": ["Có quy định nào về nơi lưu dữ liệu, bảo mật, hoặc thời gian không được gián đoạn không?"],
+    "budget": ["Dự án này đã có ngân sách năm nay chưa, hay cần trình xin?"],
+    "timeline": ["Có mốc thời gian nào bắt buộc phải xong không, ví dụ kỳ quyết toán hay mùa cao điểm?"]
+  },
+  "by_industry": {
+    "phân phối": [
+      "Mỗi tháng có bao nhiêu hợp đồng, phụ lục mới với nhà cung cấp?",
+      "Chiết khấu và điều khoản thanh toán đang được theo dõi ở đâu?",
+      "Hóa đơn đầu vào đi vào ERP bằng cách nào?"
+    ],
+    "sản xuất": [
+      "Lỗi sản phẩm hiện được phát hiện ở công đoạn nào?",
+      "Nhà máy đã có camera hay hạ tầng mạng tại xưởng chưa?",
+      "Có được phép đưa hình ảnh sản xuất ra khỏi nhà máy không?"
+    ],
+    "ngân hàng": [
+      "Hồ sơ nào đang xử lý thủ công nhiều nhất (mở tài khoản, tín dụng, hợp đồng)?",
+      "Yêu cầu của khối Rủi ro và Pháp chế với AI là gì?",
+      "Dữ liệu khách hàng có được xử lý trên cloud không?"
+    ]
+  },
+  "by_persona": {
+    "Giám đốc Tài chính": ["Chi phí hiện tại của quy trình này là bao nhiêu?", "Thời gian hoàn vốn chấp nhận được là bao lâu?"],
+    "Trưởng phòng IT": ["Hệ thống nào phải tích hợp?", "Đội IT có bao nhiêu người vận hành?", "Yêu cầu bảo mật và nơi lưu dữ liệu?"],
+    "Người dùng chính": ["Một ngày làm việc của anh/chị với quy trình này diễn ra thế nào?", "Nếu bỏ được một bước, anh/chị muốn bỏ bước nào?"]
+  }
+}

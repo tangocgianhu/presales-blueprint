@@ -1,0 +1,354 @@
+{
+  "profile": {
+    "client": "Công ty CP Phân phối Dược Minh An",
+    "meeting_date": "18/11/2026",
+    "source": "data/notes/minh_an.md",
+    "stakeholders": [
+      {
+        "name": "Chị [TÊN]",
+        "role": "Giám đốc Tài chính",
+        "decision_maker": true
+      },
+      {
+        "name": "Anh [TÊN]",
+        "role": "Trưởng phòng IT",
+        "decision_maker": false
+      },
+      {
+        "name": "Chị [TÊN]",
+        "role": "Trưởng phòng Mua hàng",
+        "decision_maker": false
+      }
+    ],
+    "context": [
+      "Phân phối dược phẩm cho nhà thuốc và bệnh viện, 3 kho tại Hà Nội, Đà Nẵng, TP.HCM",
+      "Làm việc với khoảng 420 nhà cung cấp"
+    ],
+    "current_process": [
+      "Phòng Mua hàng soạn hợp đồng nhà cung cấp trên Word theo mẫu cũ",
+      "Gửi bản nháp qua email cho Pháp chế và Tài chính góp ý",
+      "Phê duyệt qua 4 cấp, trung bình 9 ngày một hợp đồng",
+      "In ra ký tay, scan rồi lưu vào thư mục chung",
+      "Kế toán nhập tay hóa đơn đầu vào vào ERP, khoảng 3.500 hóa đơn mỗi tháng"
+    ],
+    "pains": [
+      {
+        "text": "Tìm lại điều khoản chiết khấu trong hợp đồng cũ mất nhiều thời gian, phòng Mua hàng ước tính 60 giờ/tháng",
+        "hours_per_month": 60.0
+      },
+      {
+        "text": "Nhập hóa đơn tay hay sai mã số thuế, kế toán mất khoảng 120 giờ/tháng cho nhập liệu và sửa sai",
+        "hours_per_month": 120.0
+      },
+      {
+        "text": "Hợp đồng hết hạn không có cảnh báo, quý trước bỏ lỡ gia hạn 2 hợp đồng và mất chiết khấu",
+        "hours_per_month": null
+      },
+      {
+        "text": "Phê duyệt chậm vì phải chờ người ký tay khi lãnh đạo đi công tác",
+        "hours_per_month": null
+      }
+    ],
+    "goals": [
+      "Rút thời gian phê duyệt hợp đồng xuống dưới 3 ngày",
+      "Giảm một nửa thời gian nhập hóa đơn",
+      "Có cảnh báo trước 30 ngày khi hợp đồng sắp hết hạn"
+    ],
+    "systems": [
+      "ERP: SAP Business One",
+      "Email và lưu trữ: Microsoft 365"
+    ],
+    "constraints": [
+      {
+        "text": "Dữ liệu hợp đồng phải lưu tại Việt Nam",
+        "type": "data_residency"
+      },
+      {
+        "text": "Tuân thủ Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15",
+        "type": "compliance"
+      },
+      {
+        "text": "Phòng IT chỉ có 2 người, không muốn tự vận hành máy chủ",
+        "type": "it_capacity"
+      }
+    ],
+    "budget": {
+      "text": "Ngân sách dự kiến năm đầu: 800 triệu đến 1,2 tỷ đồng",
+      "min_vnd": 800000000,
+      "max_vnd": 1200000000
+    },
+    "hourly_cost_vnd": 150000,
+    "timeline": [
+      "Muốn chạy thử trong quý 1/2027, đưa vào dùng chính thức trước tháng 6/2027"
+    ],
+    "open_questions": [
+      "Nhà cung cấp có sẵn sàng ký số không, hay cần hỗ trợ họ đăng ký chứng thư số?",
+      "Pháp chế có muốn AI rà soát điều khoản không, hay chỉ cần lưu trữ và tìm kiếm?"
+    ],
+    "pii_masked": {
+      "EMAIL": 1,
+      "SĐT": 1,
+      "TÊN": 3
+    },
+    "completeness": {
+      "filled": 9,
+      "required": 9,
+      "missing": []
+    }
+  },
+  "mapping": {
+    "client": "Công ty CP Phân phối Dược Minh An",
+    "rows": [
+      {
+        "id": "P1",
+        "kind": "Vấn đề",
+        "text": "Tìm lại điều khoản chiết khấu trong hợp đồng cũ mất nhiều thời gian, phòng Mua hàng ước tính 60 giờ/tháng",
+        "hours_per_month": 60.0,
+        "product": "C-Contract",
+        "product_id": "c-contract",
+        "score": 0.666,
+        "matched_keywords": [
+          "hợp đồng",
+          "điều khoản",
+          "chiết khấu"
+        ],
+        "fit": "Configure",
+        "alternative": "C-AI Legal (CLS)",
+        "notes": [
+          "Cần tích hợp với ERP",
+          "Lưu dữ liệu trên hạ tầng tại Việt Nam"
+        ]
+      },
+      {
+        "id": "P2",
+        "kind": "Vấn đề",
+        "text": "Nhập hóa đơn tay hay sai mã số thuế, kế toán mất khoảng 120 giờ/tháng cho nhập liệu và sửa sai",
+        "hours_per_month": 120.0,
+        "product": "C-Invoice",
+        "product_id": "c-invoice",
+        "score": 0.874,
+        "matched_keywords": [
+          "hóa đơn",
+          "mã số thuế",
+          "kế toán",
+          "thuế"
+        ],
+        "fit": "Configure",
+        "alternative": "C-OCR",
+        "notes": [
+          "Cần tích hợp với ERP",
+          "Lưu dữ liệu trên hạ tầng tại Việt Nam"
+        ]
+      },
+      {
+        "id": "P3",
+        "kind": "Vấn đề",
+        "text": "Hợp đồng hết hạn không có cảnh báo, quý trước bỏ lỡ gia hạn 2 hợp đồng và mất chiết khấu",
+        "hours_per_month": null,
+        "product": "C-Contract",
+        "product_id": "c-contract",
+        "score": 0.846,
+        "matched_keywords": [
+          "hợp đồng",
+          "hết hạn",
+          "gia hạn",
+          "chiết khấu"
+        ],
+        "fit": "Configure",
+        "alternative": "C-BizAgent",
+        "notes": [
+          "Cần tích hợp với ERP",
+          "Lưu dữ liệu trên hạ tầng tại Việt Nam"
+        ]
+      },
+      {
+        "id": "P4",
+        "kind": "Vấn đề",
+        "text": "Phê duyệt chậm vì phải chờ người ký tay khi lãnh đạo đi công tác",
+        "hours_per_month": null,
+        "product": "C-Sign",
+        "product_id": "c-sign",
+        "score": 0.597,
+        "matched_keywords": [
+          "ký",
+          "ký tay"
+        ],
+        "fit": "Fit",
+        "alternative": "C-Contract",
+        "notes": [
+          "Lưu dữ liệu trên hạ tầng tại Việt Nam"
+        ]
+      },
+      {
+        "id": "G1",
+        "kind": "Mục tiêu",
+        "text": "Rút thời gian phê duyệt hợp đồng xuống dưới 3 ngày",
+        "hours_per_month": null,
+        "product": "C-Contract",
+        "product_id": "c-contract",
+        "score": 0.561,
+        "matched_keywords": [
+          "hợp đồng",
+          "phê duyệt"
+        ],
+        "fit": "Configure",
+        "alternative": "",
+        "notes": [
+          "Cần tích hợp với ERP",
+          "Lưu dữ liệu trên hạ tầng tại Việt Nam"
+        ]
+      },
+      {
+        "id": "G2",
+        "kind": "Mục tiêu",
+        "text": "Giảm một nửa thời gian nhập hóa đơn",
+        "hours_per_month": null,
+        "product": "C-OCR",
+        "product_id": "c-ocr",
+        "score": 0.427,
+        "matched_keywords": [
+          "hóa đơn"
+        ],
+        "fit": "Configure",
+        "alternative": "C-Invoice",
+        "notes": [
+          "Cần tích hợp với ERP",
+          "Lưu dữ liệu trên hạ tầng tại Việt Nam"
+        ]
+      },
+      {
+        "id": "G3",
+        "kind": "Mục tiêu",
+        "text": "Có cảnh báo trước 30 ngày khi hợp đồng sắp hết hạn",
+        "hours_per_month": null,
+        "product": "C-Contract",
+        "product_id": "c-contract",
+        "score": 0.561,
+        "matched_keywords": [
+          "hợp đồng",
+          "hết hạn"
+        ],
+        "fit": "Configure",
+        "alternative": "C-BizAgent",
+        "notes": [
+          "Cần tích hợp với ERP",
+          "Lưu dữ liệu trên hạ tầng tại Việt Nam"
+        ]
+      }
+    ],
+    "bundle": [
+      "C-Contract",
+      "C-Invoice",
+      "C-Sign",
+      "C-OCR",
+      "CMC Cloud"
+    ],
+    "summary": {
+      "Configure": 6,
+      "Fit": 1
+    }
+  },
+  "analysis": {
+    "process": [
+      {
+        "step": 1,
+        "text": "Phòng Mua hàng soạn hợp đồng nhà cung cấp trên Word theo mẫu cũ",
+        "manual": false
+      },
+      {
+        "step": 2,
+        "text": "Gửi bản nháp qua email cho Pháp chế và Tài chính góp ý",
+        "manual": true
+      },
+      {
+        "step": 3,
+        "text": "Phê duyệt qua 4 cấp, trung bình 9 ngày một hợp đồng",
+        "manual": false
+      },
+      {
+        "step": 4,
+        "text": "In ra ký tay, scan rồi lưu vào thư mục chung",
+        "manual": true
+      },
+      {
+        "step": 5,
+        "text": "Kế toán nhập tay hóa đơn đầu vào vào ERP, khoảng 3.500 hóa đơn mỗi tháng",
+        "manual": true
+      }
+    ],
+    "manual_steps": 3,
+    "priorities": [
+      {
+        "id": "P2",
+        "text": "Nhập hóa đơn tay hay sai mã số thuế, kế toán mất khoảng 120 giờ/tháng cho nhập liệu và sửa sai",
+        "product": "C-Invoice",
+        "fit": "Configure",
+        "impact": 1.0,
+        "feasibility": 0.7,
+        "quadrant": "Làm trước"
+      },
+      {
+        "id": "P3",
+        "text": "Hợp đồng hết hạn không có cảnh báo, quý trước bỏ lỡ gia hạn 2 hợp đồng và mất chiết khấu",
+        "product": "C-Contract",
+        "fit": "Configure",
+        "impact": 0.9,
+        "feasibility": 0.7,
+        "quadrant": "Làm trước"
+      },
+      {
+        "id": "P4",
+        "text": "Phê duyệt chậm vì phải chờ người ký tay khi lãnh đạo đi công tác",
+        "product": "C-Sign",
+        "fit": "Fit",
+        "impact": 0.6,
+        "feasibility": 0.9,
+        "quadrant": "Làm kèm"
+      },
+      {
+        "id": "P1",
+        "text": "Tìm lại điều khoản chiết khấu trong hợp đồng cũ mất nhiều thời gian, phòng Mua hàng ước tính 60 giờ/tháng",
+        "product": "C-Contract",
+        "fit": "Configure",
+        "impact": 0.7,
+        "feasibility": 0.7,
+        "quadrant": "Làm trước"
+      }
+    ],
+    "hours_reported": 180.0
+  },
+  "roi": {
+    "reduction_assumption": 0.5,
+    "hourly_cost_vnd": 150000,
+    "lines": [
+      {
+        "need": "P1",
+        "product": "C-Contract",
+        "hours_per_month": 60.0,
+        "hours_saved": 30.0,
+        "vnd_saved_per_month": 4500000
+      },
+      {
+        "need": "P2",
+        "product": "C-Invoice",
+        "hours_per_month": 120.0,
+        "hours_saved": 60.0,
+        "vnd_saved_per_month": 9000000
+      }
+    ],
+    "vnd_saved_per_month": 13500000,
+    "vnd_saved_per_year": 162000000,
+    "payback_months_range": [
+      59.3,
+      88.9
+    ],
+    "not_counted": [
+      "Hợp đồng hết hạn không có cảnh báo, quý trước bỏ lỡ gia hạn 2 hợp đồng và mất chiết khấu",
+      "Phê duyệt chậm vì phải chờ người ký tay khi lãnh đạo đi công tác"
+    ]
+  },
+  "follow_up": [
+    "Vấn đề \"Hợp đồng hết hạn không có cảnh báo, quý trước bỏ lỡ gia hạn …\" tốn bao nhiêu giờ hoặc bao nhiêu tiền mỗi tháng?",
+    "Vấn đề \"Phê duyệt chậm vì phải chờ người ký tay khi lãnh đạo đi công…\" tốn bao nhiêu giờ hoặc bao nhiêu tiền mỗi tháng?"
+  ]
+}

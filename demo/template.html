@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presales Blueprint – Từ ghi chú discovery đến đề xuất giải pháp</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --muted:#667085; --line:#e4e7ec;
+    --brand:#0f5e9c; --brand-soft:#e6f0f8;
+    --fit:#166534; --configure:#0f5e9c; --customize:#a15c07; --gap:#b42318;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.55}
+  header{background:var(--ink);color:#fff;padding:14px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  header h1{font-size:18px;margin:0;font-weight:650}
+  header .tag{font-size:12px;background:#ffffff1f;padding:3px 10px;border-radius:99px}
+  header select{margin-left:auto;font:inherit;padding:6px 10px;border-radius:8px;border:0}
+  nav{display:flex;gap:4px;padding:0 24px;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto}
+  nav button{border:0;background:none;padding:12px 14px;font:inherit;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+  nav button.active{color:var(--brand);border-bottom-color:var(--brand);font-weight:600}
+  main{max-width:1180px;margin:0 auto;padding:20px 24px 48px}
+  section{display:none} section.active{display:block}
+  .grid{display:grid;gap:16px} .g2{grid-template-columns:1fr 1fr} .g4{grid-template-columns:repeat(4,1fr)}
+  @media(max-width:860px){.g2,.g4{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .card h3{margin:0 0 10px;font-size:15px}
+  .hint{color:var(--muted);font-size:12.5px}
+  .kpi .v{font-size:24px;font-weight:700} .kpi .l{color:var(--muted);font-size:12.5px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600;font-size:12px}
+  .pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;font-weight:600;color:#fff;white-space:nowrap}
+  .pill.Fit{background:var(--fit)} .pill.Configure{background:var(--configure)} .pill.Customize{background:var(--customize)} .pill.Gap{background:var(--gap)}
+  pre.note{white-space:pre-wrap;font-family:inherit;margin:0;max-height:560px;overflow:auto}
+  mark.pii{background:#fde7c7;color:#7a4100;border-radius:4px;padding:0 3px;font-size:12px;font-weight:600}
+  .steps{list-style:none;padding:0;margin:0;counter-reset:s}
+  .steps li{counter-increment:s;padding:8px 10px 8px 38px;position:relative;border-bottom:1px solid var(--line)}
+  .steps li:before{content:counter(s);position:absolute;left:8px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-size:12px;text-align:center;line-height:20px;font-weight:600}
+  .steps li.manual{background:#fff8ed}
+  .steps .flag{font-size:11.5px;color:#a15c07;font-weight:600;margin-left:6px}
+  .quad{display:grid;grid-template-columns:28px 1fr 1fr;grid-template-rows:1fr 1fr 24px;gap:6px;height:360px}
+  .quad .cell{border:1px solid var(--line);border-radius:8px;padding:8px;overflow:auto;background:#fff}
+  .quad .cell.hot{border-color:var(--brand);background:var(--brand-soft)}
+  .quad .cell b{font-size:12px;color:var(--muted);display:block;margin-bottom:4px}
+  .quad .axis{color:var(--muted);font-size:12px;display:flex;align-items:center;justify-content:center}
+  .quad .y{writing-mode:vertical-rl;transform:rotate(180deg)}
+  .chip{display:block;font-size:12.5px;margin:4px 0}
+  .doc h1{font-size:18px} .doc h2{font-size:15px;margin-top:20px} .doc table{margin:8px 0}
+  .doc em{color:var(--muted)}
+  .tabs2{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+  .tabs2 button{border:1px solid var(--line);background:#fff;padding:6px 12px;border-radius:8px;font:inherit;cursor:pointer}
+  .tabs2 button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  input[type=range]{width:100%}
+  .roi-out{font-size:22px;font-weight:700}
+  footer{max-width:1180px;margin:0 auto;padding:0 24px 32px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Presales Blueprint</h1>
+  <span class="tag">Ghi chú discovery → hồ sơ yêu cầu → đề xuất giải pháp</span>
+  <select id="case"></select>
+</header>
+<nav id="tabs">
+  <button data-t="m1" class="active">1. Discovery</button>
+  <button data-t="m2">2. Phân tích nghiệp vụ</button>
+  <button data-t="m3">3. Đối chiếu sản phẩm</button>
+  <button data-t="m45">4. Tài liệu cho khách hàng</button>
+</nav>
+<main>
+
+<section id="m1" class="active">
+  <div class="grid g4" id="m1-kpi"></div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card">
+      <h3>Ghi chú họp sau khi che dữ liệu cá nhân</h3>
+      <p class="hint">Che PII chạy trước mọi bước xử lý khác. Ô màu cam là chỗ đã được che.</p>
+      <pre class="note" id="m1-note"></pre>
+    </div>
+    <div class="card">
+      <h3>Hồ sơ yêu cầu</h3>
+      <p class="hint">Trích xuất theo schemas/requirement_profile.schema.json.</p>
+      <div id="m1-profile"></div>
+    </div>
+  </div>
+</section>
+
+<section id="m2">
+  <div class="grid g2">
+    <div class="card">
+      <h3>Quy trình hiện tại</h3>
+      <p class="hint">Bước nền cam là bước làm thủ công.</p>
+      <ul class="steps" id="m2-steps"></ul>
+    </div>
+    <div class="card">
+      <h3>Tác động × khả thi</h3>
+      <p class="hint">Tác động theo số giờ khách nêu, khả thi theo mức đáp ứng của sản phẩm.</p>
+      <div class="quad" id="m2-quad"></div>
+    </div>
+  </div>
+</section>
+
+<section id="m3">
+  <div class="card">
+    <h3>Ma trận fit-gap</h3>
+    <p class="hint">Fit: dùng ngay. Configure: cần cấu hình hoặc tích hợp. Customize: cần làm rõ hoặc phát triển thêm. Gap: chưa có sản phẩm phù hợp.</p>
+    <table><thead><tr><th>#</th><th>Nhu cầu</th><th>Sản phẩm</th><th>Mức</th><th>Điểm</th><th>Ghi chú</th></tr></thead><tbody id="m3-rows"></tbody></table>
+    <p id="m3-bundle" style="margin-top:12px"></p>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Khung ROI</h3>
+    <p class="hint">Chỉ tính giờ công khách hàng đã nêu. Tỷ lệ giảm thời gian là giả định, kéo để xem độ nhạy.</p>
+    <label>Giả định giảm thời gian: <b id="roi-pct"></b></label>
+    <input type="range" id="roi-r" min="10" max="80" step="5">
+    <div class="grid g4" style="margin-top:12px" id="roi-kpi"></div>
+    <p class="hint" id="roi-note"></p>
+  </div>
+</section>
+
+<section id="m45">
+  <div class="tabs2" id="doc-tabs">
+    <button data-d="business_brief" class="active">Cho lãnh đạo</button>
+    <button data-d="it_brief">Cho IT</button>
+    <button data-d="demo_script">Kịch bản demo</button>
+    <button data-d="poc_plan">Kế hoạch POC</button>
+  </div>
+  <div class="card doc" id="doc"></div>
+</section>
+
+</main>
+<footer>Dữ liệu khách hàng là giả lập. Danh mục sản phẩm tự tổng hợp từ thông tin công khai, không phải tài liệu chính thức của CMC. Mã nguồn: github.com/tangocgianhu/presales-blueprint</footer>
+
+<script>
+const DATA = __DATA__;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const vnd = x => x == null ? "–" : x >= 1e9 ? (x/1e9).toFixed(2).replace(/\.?0+$/,"").replace(".",",") + " tỷ" : (x/1e6).toFixed(1).replace(/\.0$/,"").replace(".",",") + " triệu";
+let C = DATA.cases[0], doc = "business_brief";
+
+function md(src){
+  const lines = src.split("\n"); let html = "", list = false, table = [];
+  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/_(.+?)_/g,"<em>$1</em>");
+  const flush = () => {
+    if (list){ html += "</ul>"; list = false; }
+    if (table.length){
+      const rows = table.filter(r => !/^\|\s*-/.test(r)).map(r => r.slice(1,-1).split("|").map(c => inline(c.trim())));
+      html += "<table><thead><tr>" + rows[0].map(c=>`<th>${c}</th>`).join("") + "</tr></thead><tbody>" +
+        rows.slice(1).map(r=>"<tr>"+r.map(c=>`<td>${c}</td>`).join("")+"</tr>").join("") + "</tbody></table>";
+      table = [];
+    }
+  };
+  for (const l of lines){
+    if (l.startsWith("|")){ if (list){ html += "</ul>"; list = false; } table.push(l); continue; }
+    if (table.length) flush();
+    if (l.startsWith("# ")){ flush(); html += `<h1>${inline(l.slice(2))}</h1>`; }
+    else if (l.startsWith("## ")){ flush(); html += `<h2>${inline(l.slice(3))}</h2>`; }
+    else if (l.startsWith("- ")){ if (!list){ html += "<ul>"; list = true; } html += `<li>${inline(l.slice(2))}</li>`; }
+    else if (l.trim()){ flush(); html += `<p>${inline(l)}</p>`; }
+    else flush();
+  }
+  flush(); return html;
+}
+
+function kpi(v, l){ return `<div class="card kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`; }
+
+function render(){
+  const p = C.profile, m = C.mapping, a = C.analysis;
+  $("#m1-kpi").innerHTML =
+    kpi(`${p.completeness.filled}/${p.completeness.required}`, "trường bắt buộc đã có") +
+    kpi(Object.values(p.pii_masked).reduce((x,y)=>x+y,0), "thông tin cá nhân đã che") +
+    kpi(p.pains.length, "vấn đề khách nêu") +
+    kpi(C.follow_up.length, "câu hỏi cần hỏi thêm");
+  $("#m1-note").innerHTML = esc(C.masked_note).replace(/\[(TÊN|SĐT|EMAIL|CCCD|STK|ĐỊA_CHỈ|SỐ_ĐỊNH_DANH)\]/g, '<mark class="pii">$1</mark>');
+  const list = (t, xs) => xs.length ? `<p><b>${t}</b></p><ul>${xs.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  $("#m1-profile").innerHTML =
+    `<table><thead><tr><th>Người tham gia</th><th>Vai trò</th><th>Quyết định</th></tr></thead><tbody>` +
+    p.stakeholders.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(s.role)}</td><td>${s.decision_maker?"Có":""}</td></tr>`).join("") + `</tbody></table>` +
+    `<table style="margin-top:12px"><thead><tr><th>Vấn đề</th><th>Giờ/tháng</th></tr></thead><tbody>` +
+    p.pains.map(x=>`<tr><td>${esc(x.text)}</td><td>${x.hours_per_month ?? "chưa có"}</td></tr>`).join("") + `</tbody></table>` +
+    list("Ràng buộc", p.constraints.map(c=>`${c.text} (${c.type})`)) +
+    `<p><b>Ngân sách:</b> ${p.budget ? `${vnd(p.budget.min_vnd)} – ${vnd(p.budget.max_vnd)} đồng` : "chưa có"}</p>` +
+    list("Câu hỏi gợi ý cho buổi sau", C.follow_up);
+
+  $("#m2-steps").innerHTML = a.process.map(s=>`<li class="${s.manual?"manual":""}">${esc(s.text)}${s.manual?'<span class="flag">thủ công</span>':""}</li>`).join("");
+  const q = name => a.priorities.filter(x=>x.quadrant===name).map(x=>`<span class="chip"><b style="display:inline;color:var(--ink)">${x.id}</b> ${esc(x.text.slice(0,70))}… → ${esc(x.product||"?")}</span>`).join("");
+  $("#m2-quad").innerHTML =
+    `<div class="axis y">Tác động →</div><div class="cell"><b>Cần POC để chắc</b>${q("Cần POC để chắc")}</div><div class="cell hot"><b>Làm trước</b>${q("Làm trước")}</div>` +
+    `<div class="axis y"></div><div class="cell"><b>Để sau</b>${q("Để sau")}</div><div class="cell"><b>Làm kèm</b>${q("Làm kèm")}</div>` +
+    `<div></div><div class="axis" style="grid-column:2/4">Khả thi →</div>`;
+
+  $("#m3-rows").innerHTML = m.rows.map(r=>`<tr><td>${r.id}</td><td>${esc(r.text)}</td><td>${esc(r.product||"–")}${r.alternative?`<div class="hint">khác: ${esc(r.alternative)}</div>`:""}</td><td><span class="pill ${r.fit}">${r.fit}</span></td><td>${r.score.toFixed(2)}</td><td class="hint">${esc(r.notes.join("; "))}</td></tr>`).join("");
+  $("#m3-bundle").innerHTML = `<b>Gói đề xuất:</b> ${m.bundle.map(esc).join(", ")}`;
+  $("#roi-r").value = Math.round(C.roi.reduction_assumption*100);
+  roi();
+  showDoc();
+}
+
+function roi(){
+  const r = $("#roi-r").value/100, p = C.profile, cost = p.hourly_cost_vnd;
+  $("#roi-pct").textContent = Math.round(r*100) + "%";
+  const hours = C.roi.lines.reduce((s,l)=>s+l.hours_per_month,0);
+  const month = cost ? hours*r*cost : null;
+  const b = p.budget || {};
+  const lo = month && b.min_vnd ? Math.round(b.min_vnd/month) : null, hi = month && b.max_vnd ? Math.round(b.max_vnd/month) : null;
+  const pay = lo == null ? "–" : lo === hi ? `${lo} tháng` : `${lo}–${hi} tháng`;
+  $("#roi-kpi").innerHTML = kpi(`${hours} giờ`, "giờ/tháng khách nêu") + kpi(`${(hours*r).toFixed(0)} giờ`, "giờ/tháng tiết kiệm (giả định)") +
+    kpi(vnd(month ? month*12 : null), "đồng/năm") + kpi(pay, "hoàn vốn nếu chỉ tính giờ công");
+  $("#roi-note").textContent = C.roi.not_counted.length ? "Chưa lượng hóa: " + C.roi.not_counted.join("; ") : "";
+}
+
+function showDoc(){ $("#doc").innerHTML = md(C.docs[doc]); }
+
+$("#case").innerHTML = DATA.cases.map((c,i)=>`<option value="${i}">${esc(c.profile.client)}</option>`).join("");
+$("#case").onchange = e => { C = DATA.cases[e.target.value]; render(); };
+$("#roi-r").oninput = roi;
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#tabs button, section").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); $("#" + b.dataset.t).classList.add("active");
+});
+document.querySelectorAll("#doc-tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#doc-tabs button").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); doc = b.dataset.d; showDoc();
+});
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hồ sơ yêu cầu sau buổi discovery",
+  "type": "object",
+  "required": ["client", "stakeholders", "current_process", "pains", "goals", "systems", "constraints", "budget", "timeline", "open_questions"],
+  "properties": {
+    "client": {"type": "string"},
+    "meeting_date": {"type": "string"},
+    "stakeholders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role", "decision_maker"],
+        "properties": {
+          "name": {"type": "string"},
+          "role": {"type": "string"},
+          "decision_maker": {"type": "boolean"}
+        }
+      }
+    },
+    "context": {"type": "array", "items": {"type": "string"}},
+    "current_process": {"type": "array", "items": {"type": "string"}},
+    "pains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "hours_per_month"],
+        "properties": {
+          "text": {"type": "string"},
+          "hours_per_month": {"type": ["number", "null"]}
+        }
+      }
+    },
+    "goals": {"type": "array", "items": {"type": "string"}},
+    "systems": {"type": "array", "items": {"type": "string"}},
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "type"],
+        "properties": {
+          "text": {"type": "string"},
+          "type": {"enum": ["data_residency", "compliance", "it_capacity", "downtime", "other"]}
+        }
+      }
+    },
+    "budget": {
+      "type": ["object", "null"],
+      "properties": {
+        "text": {"type": "string"},
+        "min_vnd": {"type": ["integer", "null"]},
+        "max_vnd": {"type": ["integer", "null"]}
+      }
+    },
+    "hourly_cost_vnd": {"type": ["integer", "null"]},
+    "timeline": {"type": "array", "items": {"type": "string"}},
+    "open_questions": {"type": "array", "items": {"type": "string"}}
+  }
+}

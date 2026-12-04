@@ -1,0 +1,8 @@
+﻿id,loai,nhu_cau,san_pham,muc_dap_ung,diem,ghi_chu
+P1,Vấn đề,"Tìm lại điều khoản chiết khấu trong hợp đồng cũ mất nhiều thời gian, phòng Mua hàng ước tính 60 giờ/tháng",C-Contract,Configure,0.666,Cần tích hợp với ERP; Lưu dữ liệu trên hạ tầng tại Việt Nam
+P2,Vấn đề,"Nhập hóa đơn tay hay sai mã số thuế, kế toán mất khoảng 120 giờ/tháng cho nhập liệu và sửa sai",C-Invoice,Configure,0.874,Cần tích hợp với ERP; Lưu dữ liệu trên hạ tầng tại Việt Nam
+P3,Vấn đề,"Hợp đồng hết hạn không có cảnh báo, quý trước bỏ lỡ gia hạn 2 hợp đồng và mất chiết khấu",C-Contract,Configure,0.846,Cần tích hợp với ERP; Lưu dữ liệu trên hạ tầng tại Việt Nam
+P4,Vấn đề,Phê duyệt chậm vì phải chờ người ký tay khi lãnh đạo đi công tác,C-Sign,Fit,0.597,Lưu dữ liệu trên hạ tầng tại Việt Nam
+G1,Mục tiêu,Rút thời gian phê duyệt hợp đồng xuống dưới 3 ngày,C-Contract,Configure,0.561,Cần tích hợp với ERP; Lưu dữ liệu trên hạ tầng tại Việt Nam
+G2,Mục tiêu,Giảm một nửa thời gian nhập hóa đơn,C-OCR,Configure,0.427,Cần tích hợp với ERP; Lưu dữ liệu trên hạ tầng tại Việt Nam
+G3,Mục tiêu,Có cảnh báo trước 30 ngày khi hợp đồng sắp hết hạn,C-Contract,Configure,0.561,Cần tích hợp với ERP; Lưu dữ liệu trên hạ tầng tại Việt Nam
