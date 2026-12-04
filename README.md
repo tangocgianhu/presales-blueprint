@@ -7,9 +7,9 @@
 > Đây là **sáng kiến và prototype** tôi tự làm khi ứng tuyển vị trí *Product Consultant* tại CMC TS. Repo thể hiện cách tôi sẽ làm việc với khách hàng doanh nghiệp và kế hoạch triển khai nếu được nhận, **không phải** công cụ CMC đang dùng.
 > **Khách hàng trong repo là giả lập.** Danh mục sản phẩm trong `catalog/products.json` do tôi tự tổng hợp từ thông tin công khai, chỉ ở mức mô tả chung.
 
-**Demo:** https://tangocgianhu.github.io/presales-blueprint/demo/
+**Demo:** https://tangocgianhu.github.io/presales-blueprint/demo/ (chọn khách hàng ở góc phải, kéo thanh ROI ở mục 3 để xem biểu đồ ở mục 4 thay đổi theo)
 
-![Màn hình Discovery](docs/images/01-discovery.png)
+![Tài liệu cho lãnh đạo khách hàng](docs/images/04-cho-lanh-dao.png)
 
 ## 1. Bài toán
 
@@ -31,7 +31,7 @@ Một cơ hội bán giải pháp doanh nghiệp thường đi qua 5 bước: h�
 | M1 Discovery Assistant | Requirement Gathering | Che PII, đọc ghi chú họp, xuất hồ sơ yêu cầu theo JSON schema, gợi ý câu hỏi còn thiếu | `src/discovery.py` |
 | M2 Business Analysis | Business Analysis | Đánh dấu bước thủ công, chấm tác động × khả thi | `src/analysis.py` |
 | M3 Solution Mapper | Solution Proposal | Đối chiếu nhu cầu với danh mục sản phẩm, xếp Fit / Configure / Customize / Gap, tính khung ROI | `src/solution_mapper.py` |
-| M4 Tech Explainer | Technical Communication | Một bản cho lãnh đạo, một bản cho IT (tích hợp, nơi lưu dữ liệu, Luật BVDLCN 91/2025) | `src/briefs.py` |
+| M4 Tech Explainer | Technical Communication | Một bản cho lãnh đạo (vấn đề → giải pháp, giá trị dự kiến, độ nhạy hoàn vốn), một bản cho IT (sơ đồ tích hợp, nơi lưu dữ liệu, Luật BVDLCN 91/2025) | `src/briefs.py` |
 | M5 Demo & POC Planner | Solution Presentation | Kịch bản demo theo từng người tham gia, kế hoạch POC 4 tuần có tiêu chí thành công | `src/briefs.py` |
 
 ```mermaid
@@ -65,11 +65,28 @@ M1 mặc định dùng luật (đọc theo các mục trong mẫu ghi chú). N�
 
 Một kết quả đáng chú ý: với Minh An, nếu chỉ tính giờ công khách nêu (180 giờ/tháng, giả định giảm 50%) thì cần khoảng 59 đến 89 tháng mới hoàn vốn. Nghĩa là proposal không nên dựa vào tiết kiệm giờ công, mà phải lượng hóa thêm phần chiết khấu bị mất do hợp đồng hết hạn. Công cụ liệt kê sẵn những vấn đề chưa có số để consultant hỏi lại.
 
-| Phân tích | Fit-gap và ROI | Tài liệu cho khách |
-|---|---|---|
-| ![](docs/images/02-phan-tich.png) | ![](docs/images/03-fit-gap.png) | ![](docs/images/04-tai-lieu.png) |
+## 4. Demo
 
-## 4. Cấu trúc repo
+Trang demo là một file HTML tĩnh, đọc kết quả trong `outputs/` và trình bày theo đúng thứ tự làm việc với khách hàng.
+
+| Mục | Nội dung |
+|---|---|
+| 1. Discovery | Ghi chú họp sau khi che dữ liệu cá nhân, hồ sơ yêu cầu, câu hỏi cần hỏi thêm |
+| 2. Phân tích nghiệp vụ | Quy trình hiện tại có đánh dấu bước thủ công, ma trận tác động × khả thi |
+| 3. Đối chiếu sản phẩm | Ma trận fit-gap, gói đề xuất, khung ROI có thanh kéo giả định |
+| 4. Tài liệu cho khách hàng | 4 bản trình bày theo người đọc: lãnh đạo, IT, kịch bản demo, kế hoạch POC. Có nút xem bản văn bản và in / lưu PDF |
+
+| Discovery | Phân tích nghiệp vụ | Đối chiếu sản phẩm |
+|---|---|---|
+| ![](docs/images/01-discovery.png) | ![](docs/images/02-phan-tich.png) | ![](docs/images/03-fit-gap.png) |
+
+| Cho IT | Kịch bản demo | Kế hoạch POC |
+|---|---|---|
+| ![](docs/images/05-cho-it.png) | ![](docs/images/06-kich-ban-demo.png) | ![](docs/images/07-ke-hoach-poc.png) |
+
+Bản cho lãnh đạo không làm đẹp con số: biểu đồ hoàn vốn chỉ dùng giờ công khách đã nêu, và các vấn đề chưa có số được tách riêng thành phần "cần đo trong POC".
+
+## 5. Cấu trúc repo
 
 ```
 presales-blueprint/
@@ -88,12 +105,12 @@ presales-blueprint/
 │   ├── run_pipeline.py          # Chạy toàn bộ
 │   └── build_demo.py            # Nhúng kết quả vào demo
 ├── outputs/<khách hàng>/        # Kết quả đã sinh: profile, fit_gap.csv, 4 tài liệu
-├── demo/                        # Trang demo tĩnh
+├── demo/                        # Trang demo tĩnh (template.html + index.html đã nhúng dữ liệu)
 ├── docs/                        # Chỉ số đo hiệu quả, ảnh chụp màn hình
 └── tests/                       # 26 test
 ```
 
-## 5. Cách chạy
+## 6. Cách chạy
 
 Cần Python 3.9 trở lên, không cần thư viện ngoài. Riêng pytest dùng để chạy test.
 
@@ -108,7 +125,7 @@ python src/run_pipeline.py --reduction 0.3
 python src/discovery.py data/notes/minh_an.md
 python src/solution_mapper.py data/notes/hung_phat.md
 
-# Dựng lại demo, sau đó mở demo/index.html
+# Dựng lại demo sau khi sửa ghi chú hoặc code, sau đó mở demo/index.html
 python src/build_demo.py
 
 # Test
@@ -118,15 +135,16 @@ python -m pytest -q
 
 Thêm khách hàng mới: viết ghi chú theo các mục `## Người tham gia`, `## Hiện trạng quy trình`, `## Vấn đề`, `## Mục tiêu`, `## Hệ thống hiện có`, `## Ràng buộc`, `## Ngân sách và thời gian`, `## Câu hỏi còn mở`, lưu vào `data/notes/`, rồi chạy lại.
 
-## 6. Giới hạn hiện tại
+## 7. Giới hạn hiện tại
 
 - Danh mục sản phẩm là bản tự tổng hợp, mô tả chung. Khi làm thật cần lấy từ tài liệu chính thức của Product team.
 - Ngưỡng chấm Fit/Configure/Customize chọn bằng tay trên 2 hồ sơ mẫu, chưa hiệu chỉnh trên dữ liệu thật.
 - M1 bản luật yêu cầu ghi chú theo mẫu. Ghi chú tự do cần dùng chế độ LLM.
 - Che tên người dựa vào từ xưng hô đứng trước. Tên đứng một mình có thể bị sót.
 - Khung ROI chỉ tính giờ công khách tự nêu, tỷ lệ giảm là giả định.
+- Nhãn "thủ công" trong quy trình dựa vào danh sách từ khóa, nên có thể bỏ sót bước như "soạn trên Word".
 
-## 7. Nếu được nhận: kế hoạch 30-60-90 ngày
+## 8. Nếu được nhận: kế hoạch 30-60-90 ngày
 
 | Giai đoạn | Việc chính | Đầu ra |
 |---|---|---|
